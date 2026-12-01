@@ -1,0 +1,231 @@
+{
+  "hero-advocate": {
+    "kind": "person",
+    "ratio": "4/5",
+    "alt": "Advocate portrait reference in formal legal attire",
+    "prompt": "Photorealistic editorial portrait of a confident Black Kenyan advocate, about 40, tailored deep navy or charcoal suit, seated at a dark wooden desk in elegant law chambers, law books softly out of focus behind, warm window light from the left, shallow depth of field, direct but warm expression, portrait orientation 4:5, no text, no logos",
+    "have": true
+  },
+  "advocate-portrait": {
+    "kind": "person",
+    "ratio": "4/5",
+    "alt": "Editorial portrait reference of an advocate in formal legal attire",
+    "prompt": "Supplied portrait reference.",
+    "have": true,
+    "pos": "50% 42%"
+  },
+  "about-office": {
+    "kind": "scene",
+    "ratio": "4/3",
+    "alt": "A modern chambers office with a leather chair and timber shelving",
+    "prompt": "Photorealistic interior of a modern boutique law office reception in Nairobi, deep maroon accent wall, warm wood desk, framed certificates, soft daylight, uncluttered, landscape 4:3, no people, no text",
+    "pos": "50% 58%",
+    "have": true
+  },
+  "office-meeting": {
+    "kind": "person",
+    "ratio": "4/3",
+    "alt": "A meeting table set with notepads and water glasses",
+    "prompt": "Photorealistic scene: a Black advocate and a Black client in business dress reviewing documents at a wooden meeting table in a bright office, attentive and respectful mood, shallow depth of field, landscape 4:3, no text",
+    "pos": "50% 55%",
+    "have": true
+  },
+  "office-library": {
+    "kind": "scene",
+    "ratio": "4/3",
+    "alt": "Timber shelves with books and framed art in the chambers",
+    "prompt": "Photorealistic close view of a law library shelf with leather-bound law reports, warm side lighting, shallow depth of field, burgundy and wood tones, landscape 4:3, no text",
+    "have": true
+  },
+  "office-reception": {
+    "kind": "person",
+    "ratio": "4/3",
+    "alt": "A desk with a lamp, books and an open notebook",
+    "prompt": "Photorealistic scene: a friendly Black receptionist in smart business wear welcoming a visitor at a modern law office front desk, maroon and white interior, landscape 4:3, no text",
+    "have": true
+  },
+  "team-associate-1": {
+    "kind": "person",
+    "ratio": "4/5",
+    "alt": "Formal legal portrait reference",
+    "prompt": "Photorealistic professional portrait of a Black Kenyan woman, about 32, tailored charcoal blazer, warm smile, soft neutral background, portrait 4:5, no text",
+    "have": true
+  },
+  "team-associate-2": {
+    "kind": "person",
+    "ratio": "4/5",
+    "alt": "Advocacy robe and law books still life",
+    "prompt": "Photorealistic professional portrait of a Black Kenyan man, about 30, navy suit, light shirt, thoughtful expression, soft neutral background, portrait 4:5, no text",
+    "have": true
+  },
+  "team-admin": {
+    "kind": "person",
+    "ratio": "4/5",
+    "alt": "Legal office branding and stationery",
+    "prompt": "Photorealistic professional portrait of a Black Kenyan woman, about 28, smart maroon blouse, friendly expression, soft neutral background, portrait 4:5, no text",
+    "have": true
+  },
+  "consultation": {
+    "kind": "person",
+    "ratio": "3/2",
+    "alt": "Symbolic legal consultation still life with scales of justice",
+    "prompt": "Photorealistic scene of a private consultation: a Black advocate listening carefully to a Black client across a desk, warm light, calm, trustworthy, landscape 3:2, no text",
+    "have": true
+  },
+  "svc-criminal-law": {
+    "kind": "person",
+    "ratio": "4/3",
+    "alt": "A black wooden gavel on a sound block beside an open law book",
+    "prompt": "Photorealistic scene: a Black advocate in a dark suit reassuring a client outside a courtroom door, serious but supportive mood, landscape 4:3, no text, no gavel clichés",
+    "pos": "50% 40%",
+    "have": true
+  },
+  "svc-litigation": {
+    "kind": "person",
+    "ratio": "4/3",
+    "alt": "Brass scales of justice and a gavel on a desk in a law library",
+    "prompt": "Photorealistic scene: a Black advocate preparing thick case files at a desk with a laptop, books and a lamp, evening light, landscape 4:3, no text",
+    "pos": "50% 42%",
+    "have": true
+  },
+  "svc-property-law": {
+    "kind": "scene",
+    "ratio": "4/3",
+    "alt": "A wood-slat wall and shelves with plants in a modern interior",
+    "prompt": "Photorealistic flat-lay of land title documents, a site plan, a pen and a small model house on a wooden table, warm light, landscape 4:3, no text",
+    "pos": "50% 62%",
+    "have": true
+  },
+  "svc-corporate-commercial-law": {
+    "kind": "person",
+    "ratio": "4/3",
+    "alt": "A desk flat-lay with files, a laptop and a clipboard",
+    "prompt": "Photorealistic scene: two Black business partners and an advocate reviewing and signing an agreement in a modern boardroom, landscape 4:3, no text, no handshake cliché",
+    "pos": "50% 62%",
+    "have": true
+  },
+  "svc-family-and-succession": {
+    "kind": "person",
+    "ratio": "4/3",
+    "alt": "An advocate in a black robe clasping a client's hands",
+    "prompt": "Photorealistic scene: a Black family seated with an advocate reviewing a will at a living-room style consultation space, gentle warm light, landscape 4:3, no text",
+    "pos": "50% 22%",
+    "have": true
+  },
+  "svc-employment-law": {
+    "kind": "person",
+    "ratio": "4/3",
+    "alt": "A pen, notebook and keyboard on a desk",
+    "prompt": "Photorealistic scene: a Black professional reading an employment contract with an advocate pointing to a clause, bright office, landscape 4:3, no text",
+    "pos": "50% 72%",
+    "have": true
+  },
+  "svc-constitutional-administrative-law": {
+    "kind": "scene",
+    "ratio": "4/3",
+    "alt": "A calm desk with an open notebook and books in soft window light",
+    "prompt": "Photorealistic close-up of a bound constitution and a fountain pen on a dark desk, soft directional light, burgundy tones, landscape 4:3, no text readable, no flag clichés",
+    "pos": "50% 78%",
+    "have": true
+  },
+  "svc-notary-and-oaths": {
+    "kind": "scene",
+    "ratio": "4/3",
+    "alt": "A maroon leather notebook embossed with the firm's logo",
+    "prompt": "Photorealistic close-up of a Black professional's hands stamping and signing a document with a notary stamp, wooden desk, shallow depth of field, landscape 4:3, no readable text",
+    "pos": "50% 60%",
+    "have": true
+  },
+  "art-impounded-vehicle": {
+    "kind": "scene",
+    "ratio": "3/2",
+    "alt": "Justice scales in a law library",
+    "prompt": "Photorealistic moody scene: car keys and vehicle documents on a desk, a car blurred in the background through a window, landscape 3:2, no readable text or plates",
+    "have": true
+  },
+  "art-buying-land": {
+    "kind": "scene",
+    "ratio": "3/2",
+    "alt": "Advocacy office branding on stationery",
+    "prompt": "Photorealistic open plot of land in Kenya at golden hour with a survey beacon in the foreground, landscape 3:2, no people, no text",
+    "have": true
+  },
+  "art-employment-contracts": {
+    "kind": "person",
+    "ratio": "3/2",
+    "alt": "A clipboard with a document and a pen on a desk",
+    "prompt": "Photorealistic scene: a Black manager and a young Black employee reviewing a printed contract together at a desk, landscape 3:2, no text",
+    "have": true
+  },
+  "art-affidavit-notary": {
+    "kind": "scene",
+    "ratio": "3/2",
+    "alt": "A fountain pen resting on a handwritten letter",
+    "prompt": "Photorealistic desk scene with a document, pen and rubber stamp, soft light, burgundy folder, landscape 3:2, no readable text",
+    "have": true
+  },
+  "cta-background": {
+    "kind": "scene",
+    "ratio": "16/7",
+    "alt": "A black gavel and sound block in dramatic light",
+    "prompt": "Photorealistic wide shot of an elegant law office corridor with maroon walls and warm lights at dusk, cinematic, landscape 16:7, no people, no text",
+    "pos": "50% 50%",
+    "have": true
+  },
+  "hero-brand": {
+    "kind": "scene",
+    "ratio": "2/3",
+    "alt": "A maroon leather notebook embossed with the Onchwati and Associates logo on a marble desk with a fountain pen",
+    "prompt": "Supplied photograph.",
+    "have": true,
+    "pos": "50% 55%"
+  },
+  "firm-business-cards": {
+    "kind": "scene",
+    "ratio": "3/4",
+    "alt": "Burgundy and ivory Onchwati Advocates business card branding",
+    "pos": "50% 50%"
+  },
+  "firm-stationery": {
+    "kind": "scene",
+    "ratio": "3/4",
+    "alt": "Onchwati Advocates stationery and office brand mockup",
+    "pos": "50% 50%"
+  },
+  "firm-office-sign": {
+    "kind": "scene",
+    "ratio": "2/3",
+    "alt": "Onchwati and Associates Advocates wall sign in a wood-paneled office",
+    "pos": "50% 45%"
+  },
+  "justice-scales": {
+    "kind": "scene",
+    "ratio": "9/16",
+    "alt": "Brass scales of justice and law books in dramatic light",
+    "pos": "50% 50%"
+  },
+  "law-office-still-life": {
+    "kind": "scene",
+    "ratio": "2/3",
+    "alt": "Advocacy robe, Kenyan law books and legal desk still life",
+    "pos": "50% 50%"
+  },
+  "advocate-portrait-reference": {
+    "kind": "person",
+    "ratio": "4/5",
+    "alt": "Editorial portrait of an advocate in formal legal attire",
+    "pos": "50% 45%"
+  },
+  "barrister-wig": {
+    "kind": "scene",
+    "ratio": "2/3",
+    "alt": "Traditional barrister wig displayed against a dark background",
+    "pos": "50% 50%"
+  },
+  "advocate-milestone": {
+    "kind": "scene",
+    "ratio": "3/4",
+    "alt": "Symbolic portrait celebrating an advocate professional milestone",
+    "pos": "50% 50%"
+  }
+}

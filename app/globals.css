@@ -1,0 +1,92 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-warm font-sans text-[17px] leading-relaxed text-ink antialiased; }
+  h1, h2, h3, h4 { text-wrap: balance; }
+  ::selection { background: #701F32; color: #fff; }
+  :focus-visible { outline: 3px solid #701F32; outline-offset: 3px; }
+  .on-dark :focus-visible, .bg-maroon :focus-visible, .bg-maroon-deep :focus-visible { outline-color: #fff; }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex min-h-[48px] items-center justify-center px-6 py-3 text-[15px] font-semibold transition-colors duration-200;
+  }
+  .btn-primary { @apply bg-maroon text-white hover:bg-maroon-rich; }
+  .btn-outline { @apply border border-maroon text-maroon hover:bg-maroon hover:text-white; }
+  .container-x { @apply mx-auto max-w-page px-6; }
+  .field { @apply mt-2 block w-full border border-line bg-white px-4 py-3 text-ink placeholder:text-muted/70 focus:border-maroon; }
+  .prose-body p { @apply mb-5 text-lg leading-[1.8]; }
+}
+
+/* One orchestrated entrance, used on the home hero only. */
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.rise-2 { animation-delay: 0.12s; }
+.rise-3 { animation-delay: 0.24s; }
+.rise-4 { animation-delay: 0.38s; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.001ms !important; animation-delay: 0ms !important; transition-duration: 0.001ms !important; }
+}
+
+/* Gentle fade-up as sections scroll into view. Browsers without support simply show the content. */
+@supports (animation-timeline: view()) {
+  .reveal { animation: rise linear both; animation-timeline: view(); animation-range: entry 5% entry 45%; }
+}
+
+/* Responsive navigation: compact header and an editorial mobile drawer. */
+@media (max-width: 639px) {
+  body { font-size: 16px; }
+  .container-x { padding-left: 1rem; padding-right: 1rem; }
+  .mobile-menu-panel { border-top-right-radius: 1.35rem; }
+}
+.mobile-menu-panel { overscroll-behavior: contain; }
+.mobile-menu-panel nav a { -webkit-tap-highlight-color: transparent; }
+
+/* Mobile navigation is intentionally built as a fixed portal so it cannot be
+   clipped by sticky-header stacking contexts or page overflow. */
+.mobile-menu-toggle { background: #5B1724; color: #fff; box-shadow: 0 5px 18px rgba(59,16,26,.2); }
+.mobile-drawer-backdrop { position: fixed; inset: 0; z-index: 1000; display: flex; background: rgba(19,12,14,.54); backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); animation: backdrop-in .18s ease-out both; }
+.mobile-drawer { position: relative; display: flex; flex-direction: column; width: min(88vw, 420px); max-width: 100%; height: 100dvh; overflow: hidden; color: #fff; background: #3B101A; box-shadow: 20px 0 60px rgba(0,0,0,.24); animation: drawer-in .26s cubic-bezier(.2,.8,.2,1) both; }
+.mobile-drawer-head { position: relative; overflow: hidden; padding: max(1.2rem,env(safe-area-inset-top)) 1.35rem 1.3rem; border-bottom: 1px solid rgba(255,255,255,.1); background: linear-gradient(145deg,#641d2e,#3B101A 75%); }
+.mobile-drawer-brand { position: relative; z-index: 2; padding-right: 3.2rem; }
+.drawer-close { position: absolute; z-index: 3; top: max(1.05rem,env(safe-area-inset-top)); right: 1.05rem; width: 2.75rem; height: 2.75rem; display: grid; place-items: center; border: 1px solid rgba(255,255,255,.25); border-radius: 999px; background: rgba(255,255,255,.08); color: white; }
+.drawer-orbit { position: absolute; border: 1px solid rgba(255,255,255,.1); border-radius: 999px; pointer-events: none; }
+.orbit-one { width: 15rem; height: 15rem; right: -6rem; top: -7rem; }
+.orbit-two { width: 10rem; height: 10rem; right: -3.5rem; top: -4.5rem; }
+.drawer-kicker { position: relative; margin-top: 1.55rem; color: rgba(255,255,255,.56); font-size: .63rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; }
+.mobile-drawer-head h2 { position: relative; margin-top: .6rem; font-family: var(--font-serif); font-size: 2rem; line-height: 1.08; font-weight: 500; }
+.drawer-subtitle { position: relative; margin-top: .9rem; font-size: .77rem; color: rgba(255,255,255,.6); }
+.mobile-drawer-nav { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 1rem .95rem 1.1rem; }
+.drawer-section-label { padding: .15rem .75rem .6rem; font-size: .62rem; font-weight: 700; letter-spacing: .2em; color: rgba(255,255,255,.42); text-transform: uppercase; }
+.drawer-link { display: flex; align-items: center; gap: .8rem; min-height: 3.45rem; margin: .38rem 0; padding: .5rem .75rem; border-radius: 1rem; color: rgba(255,255,255,.87); background: rgba(255,255,255,.055); border: 1px solid rgba(255,255,255,.045); transition: background .18s, transform .18s, color .18s; -webkit-tap-highlight-color: transparent; }
+.drawer-link:active { transform: scale(.985); }
+.drawer-link-active { color: #5B1724; background: #FAF3E9; border-color: rgba(255,255,255,.4); box-shadow: 0 6px 20px rgba(0,0,0,.12); }
+.drawer-link-icon { display: grid; place-items: center; width: 2.35rem; height: 2.35rem; flex: 0 0 auto; border-radius: 50%; background: rgba(255,255,255,.11); color: white; }
+.drawer-link-active .drawer-link-icon { color: white; background: #5B1724; }
+.drawer-link-title { flex: 1; font-family: var(--font-serif); font-size: 1.18rem; line-height: 1; }
+.drawer-number { font-size: .68rem; color: rgba(255,255,255,.32); }
+.drawer-link-active .drawer-number { color: rgba(91,23,36,.4); }
+.drawer-arrow { opacity: .35; }
+.mobile-drawer-footer { padding: .95rem 1.15rem max(1rem,env(safe-area-inset-bottom)); border-top: 1px solid rgba(255,255,255,.1); background: rgba(0,0,0,.13); }
+.drawer-cta { display: flex; align-items: center; justify-content: center; gap: .55rem; min-height: 3.25rem; padding: .6rem 1rem; border-radius: .9rem; color: #5B1724; background: #FAF3E9; font-weight: 700; font-size: .88rem; box-shadow: 0 7px 18px rgba(0,0,0,.14); }
+.drawer-contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin-top: .55rem; }
+.drawer-contact-grid a { display: flex; align-items: center; justify-content: center; gap: .45rem; min-height: 2.7rem; border: 1px solid rgba(255,255,255,.2); border-radius: .8rem; color: rgba(255,255,255,.9); font-size: .79rem; }
+.drawer-tagline { margin-top: .65rem; text-align: center; font-size: .61rem; letter-spacing: .09em; color: rgba(255,255,255,.4); }
+.mobile-bottom-dock { position: fixed; z-index: 80; left: .75rem; right: .75rem; bottom: max(.55rem,env(safe-area-inset-bottom)); display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); align-items: center; gap: .12rem; padding: .42rem .35rem; border: 1px solid rgba(91,23,36,.08); border-radius: 1.25rem; background: rgba(255,255,255,.94); box-shadow: 0 10px 32px rgba(36,20,24,.18); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); }
+.dock-item { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .2rem; min-width: 0; min-height: 3.15rem; border: 0; border-radius: .9rem; color: #77716F; background: transparent; font: inherit; font-size: .62rem; font-weight: 600; line-height: 1; text-decoration: none; -webkit-tap-highlight-color: transparent; }
+.dock-icon { display: grid; place-items: center; width: 2.15rem; height: 1.8rem; border-radius: 999px; transition: background .2s,color .2s; }
+.dock-active { color: #5B1724; }
+.dock-active .dock-icon { color: #5B1724; background: #F3E7E7; }
+body { padding-bottom: 0; }
+@keyframes drawer-in { from { transform: translateX(-102%); } to { transform: translateX(0); } }
+@keyframes backdrop-in { from { opacity: 0; } to { opacity: 1; } }
+@media (min-width: 1024px) { .mobile-bottom-dock { display: none; } }
+@media (max-width: 1023px) { main { padding-bottom: 5.7rem; } footer { padding-bottom: 5.6rem; } }
+@media (max-width: 639px) { .mobile-drawer { width: min(90vw, 390px); } .mobile-drawer-head h2 { font-size: 1.8rem; } }
+@media (prefers-reduced-motion: reduce) { .mobile-drawer,.mobile-drawer-backdrop { animation: none; } }
