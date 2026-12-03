@@ -2,10 +2,34 @@ import type { MetadataRoute } from "next";
 import { articles, services, siteUrl } from "@/lib/data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = ["", "/about", "/services", "/team", "/insights", "/contact", "/consultation", "/privacy", "/terms"].map((p) => ({ url: `${siteUrl}${p}`, changeFrequency: "monthly" as const, priority: p === "" ? 1 : 0.7 }));
+  const pages = [
+    "",
+    "/about",
+    "/services",
+    "/team",
+    "/insights",
+    "/contact",
+    "/consultation",
+  ];
+
   return [
-    ...pages,
-    ...services.map((s) => ({ url: `${siteUrl}/services/${s.slug}`, changeFrequency: "monthly" as const, priority: 0.8 })),
-    ...articles.map((a) => ({ url: `${siteUrl}/insights/${a.slug}`, lastModified: a.date, changeFrequency: "yearly" as const, priority: 0.6 })),
+    ...pages.map((path) => ({
+      url: `${siteUrl}${path}`,
+      changeFrequency: "monthly" as const,
+      priority: path === "" ? 1 : 0.7,
+    })),
+
+    ...services.map((service) => ({
+      url: `${siteUrl}/services/${service.slug}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
+
+    ...articles.map((article) => ({
+      url: `${siteUrl}/insights/${article.slug}`,
+      lastModified: article.date,
+      changeFrequency: "yearly" as const,
+      priority: 0.6,
+    })),
   ];
 }
