@@ -1,3 +1,4 @@
+
 import type { MetadataRoute } from "next";
 import { siteUrl } from "@/lib/data";
 
@@ -7,9 +8,12 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/"],
+        disallow: [
+          "/api/",
+        ],
       },
     ],
-    sitemap: `${siteUrl}/sitemap.xml`,
+    sitemap: `${siteUrl.replace(/\/+$/, "")}/sitemap.xml`,
+    host: siteUrl.replace(/\/+$/, ""),
   };
 }
