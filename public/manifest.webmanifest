@@ -1,0 +1,13 @@
+{
+  "name": "Onchwati and Associates Advocates",
+  "short_name": "Onchwati Advocates",
+  "description": "Legal services in Nairobi, Kenya.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#5B1724",
+  "icons": [
+    { "src": "/icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/apple-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
